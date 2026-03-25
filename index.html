@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Log In</title>
+    <link
+      rel="icon"
+      href="Pictures/350823353_634579861577587_180157369654308810_n-removebg-preview (2).png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <div class="box-main-div">
+        <div class="intro-main-div">
+          <div class="intro-div">
+            <img
+              class="lsths-logo"
+              src="Pictures/350823353_634579861577587_180157369654308810_n-removebg-preview (2).png"
+            />
+            <h1>WELCOME!</h1>
+            <p>
+              Welcome to Labo Science and Technology High School E-Library Admin Panel. Manage, access, and organize
+              research records efficiently.
+            </p>
+          </div>
+        </div>
+        <div class="logIn-main-div">
+          <h1>Admin Panel</h1>
+          <div class="logIn-div">
+            <input id="username" type="text" placeholder="Username" />
+            <div class="password-div">
+              <input id="password" type="password" placeholder="Password" />
+              <button
+                class="show-btn"
+                id="show_btn"
+                type="button"
+                onclick="togglePassword(this)"
+              >
+                Show
+              </button>
+            </div>
+            <p id="inc-alert" class="inc-alert">
+              Incorrect Username or Password.
+            </p>
+
+            <button id="logIn_btn" class="login-btn" type="button">
+              Log In
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
